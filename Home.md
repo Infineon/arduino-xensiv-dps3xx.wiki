@@ -23,7 +23,6 @@ The result FIFO can store up to 32 measurement results, allowing for a reduced h
 
 <table>
     <th>
-        <td> </td>
         <td>DPS310</td>
         <td>DPS368</td>
     </th>
