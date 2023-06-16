@@ -5,8 +5,8 @@ Arduino Library DPS310 and DPS368 Shield2Go and Kit 2Go.
 
 <table>
     <tr>
-        <td><img src="img/dps310.png" height="150"></td>
-        <td><img src="img/dps368.png" height="150"></td>
+        <td><img src="img/dps310.png" height="80"></td>
+        <td><img src="img/dps368.png" height="80"></td>
     </tr>
 </table>
 
@@ -91,8 +91,8 @@ Both, the DPS310 and the DPS368 are available as Shield2Go breakout board or as 
 <table>
     <tr>
         <td rowspan=2>Shield2Go</td>
-        <td><img src="img/dps310-shield2go.png" height="150"></td>
-        <td><img src="img/dps368-shield2go.png" height="150"></td>
+        <td><img src="img/dps310-shield2go.png" height="80"></td>
+        <td><img src="img/dps368-shield2go.png" height="80"></td>
     </tr>
     <tr>
         <td style="test-align : center"><a href="https://www.infineon.com/cms/en/product/evaluation-boards/s2go-pressure-dps310/">XENSIV™ DPS310 Shield2Go</a></td>
@@ -100,8 +100,8 @@ Both, the DPS310 and the DPS368 are available as Shield2Go breakout board or as 
     </tr>
     <tr>
        <td rowspan=2>Kit 2Go</td>
-        <td><img src="img/dps310-kit2go.png" height="150"></td>
-        <td><img src="img/dps368-kit2go.png" height="150"></td>
+        <td><img src="img/dps310-kit2go.png" height="80"></td>
+        <td><img src="img/dps368-kit2go.png" height="80"></td>
     </tr>
     <tr>
         <td style="test-align : center"><a href="https://www.infineon.com/cms/en/product/evaluation-boards/kit_dps310_2go/">XENSIV™ DPS310 Kit 2Go</a></td>
