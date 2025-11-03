@@ -18,17 +18,11 @@ The result FIFO can store up to 32 measurement results, allowing a reduced host 
 
 ## Useful Links
 
-### DPS310
-* [Datasheet](https://www.infineon.com/dgdl/Infineon-DPS310-DS-v01_00-EN.pdf?fileId=5546d462576f34750157750826c42242)
-* [Product Page](https://www.infineon.com/cms/de/product/sensor/pressure-sensors/pressure-sensors-for-iot/dps310/)
-* [Product Page Shield2Go](https://www.infineon.com/cms/en/product/evaluation-boards/s2go-pressure-dps310/)
-* [Product Page Kit 2Go](https://www.infineon.com/cms/de/product/evaluation-boards/kit_dps310_2go/)
-
 ### DPS368
 * [Datasheet](https://www.infineon.com/dgdl/Infineon-DPS368-DS-v01_00-EN.pdf?fileId=5546d46269e1c019016a0c45105d4b40)
-* [Product Page](https://www.infineon.com/cms/de/product/sensor/pressure-sensors/pressure-sensors-for-iot/dps368/)
-* [Product Page Shield2Go](https://www.infineon.com/cms/en/product/evaluation-boards/s2go-pressure-dps368/)
-* [Product Page Kit 2Go](https://www.infineon.com/cms/de/product/evaluation-boards/kit_dps368_2go/)
+* [Product Page](https://www.infineon.com/part/DPS368)
+* [Product Page Shield2Go](https://www.infineon.com/evaluation-board/S2GO-PRESSURE-DPS368)
+* [Product Page Kit 2Go](https://www.infineon.com/evaluation-board/KIT-DPS368-2GO)
 
 ## Product Comparison
 
@@ -104,8 +98,8 @@ Both, the DPS310 and the DPS368 are available as Shield2Go breakout board or as 
         <td><img src="img/dps368-kit2go.png" height="80"></td>
     </tr>
     <tr>
-        <td style="test-align : center"><a href="https://www.infineon.com/cms/en/product/evaluation-boards/kit_dps310_2go/">XENSIV™ DPS310 Kit 2Go</a></td>
-        <td style="test-align : center"><a href="https://www.infineon.com/cms/en/product/evaluation-boards/kit_dps368_2go/">XENSIV™ DPS368 Kit 2Go</a></td>
+        <td style="text-align : center">XENSIV™ DPS310 Kit 2Go *(deprecated)*</td>
+        <td style="text-align : center"><a href="https://www.infineon.com/cms/en/product/evaluation-boards/kit_dps368_2go/">XENSIV™ DPS368 Kit 2Go</a></td>
     </tr>
 </table>
 
